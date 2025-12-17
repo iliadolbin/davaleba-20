@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0c122c, #1d2c67);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+    max-width: 900px;
+    width: 100%;
+}
+
+
+.card {
+    background: #1e2d69;
+    padding: 30px;
+    border-radius: 15px;
+    color: white;
+    position: relative;
+}
+
+
+.logo-card {
+    flex: 1;
+}
+
+.logo {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.icons {
+    display: flex;
+    gap: 15px;
+}
+
+.icon {
+    width: 45px;
+    height: 45px;
+    background: #0c122c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+
+.storage-card {
+    flex: 2;
+}
+
+.text {
+    font-size: 14px;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+
+.progress {
+    background: #0c122c;
+    height: 18px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 81.5%;
+    height: 100%;
+    background: linear-gradient(to right, #ff8f71, #ff4d97);
+    border-radius: 10px;
+}
+
+
+.labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-top: 8px;
+    opacity: 0.8;
+}
+
+
+.bubble {
+    position: absolute;
+    top: -40px;
+    right: 30px;
+    background: white;
+    color: black;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.bubble .big {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .bubble {
+        position: static;
+        margin-top: 20px;
+        align-self: flex-end;
+    }
+}
